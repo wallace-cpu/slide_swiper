@@ -1,0 +1,129 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #121214 0%, #1a1a1e 100%);
+    font-family: 'Inter', sans-serif;
+    color: #fff;
+}
+
+.container {
+    width: 90%;
+    max-width: 600px;
+    height: 450px;
+    position: relative;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 30px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(10px);
+    overflow: hidden;
+}
+
+/* Slide container */
+.swiper {
+    width: 100%;
+    height: 100%;
+    padding-bottom: 50px; /* Space for the play button */
+}
+
+/* Centraliza a imagem dentro do slide */
+.swiper-slide {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+/* IMAGEM CENTRALIZADA E COM EFEITO DE HOVER */
+.swiper-slide img {
+    width: 200px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+    transition: all 0.4s ease;
+    cursor: pointer;
+}
+
+.swiper-slide-active img {
+    transform: scale(1.1);
+    box-shadow: 0 15px 35px rgba(130, 10, 209, 0.3);
+    border: 2px solid rgba(130, 10, 209, 0.5);
+}
+
+/* Setas - Nubank premium style */
+.swiper-button-next,
+.swiper-button-prev {
+    color: #820AD1;
+    background: rgba(255, 255, 255, 0.9);
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    transition: all 0.3s ease;
+}
+
+.swiper-button-next:after,
+.swiper-button-prev:after {
+    font-size: 18px;
+    font-weight: 900;
+}
+
+.swiper-button-next:hover,
+.swiper-button-prev:hover {
+    transform: scale(1.1);
+    background: #820AD1;
+    color: #fff;
+    box-shadow: 0 6px 20px rgba(130, 10, 209, 0.4);
+}
+
+/* Posicionamento ajustado das setas */
+.swiper-button-prev { left: 20px; }
+.swiper-button-next { right: 20px; }
+
+/* Botão play container */
+.controls-container {
+    position: absolute;
+    bottom: 25px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 10;
+}
+
+.play-btn {
+    background: linear-gradient(90deg, #820AD1 0%, #6a08ab 100%);
+    color: #fff;
+    border: none;
+    padding: 12px 28px;
+    font-size: 15px;
+    font-weight: 600;
+    font-family: 'Inter', sans-serif;
+    border-radius: 30px;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(130, 10, 209, 0.3);
+    transition: all 0.3s cubic-bezier(0.25, 1, 0.5, 1);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.play-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(130, 10, 209, 0.5);
+}
+
+.play-btn:active {
+    transform: translateY(1px);
+}
+
+.play-btn svg {
+    transition: all 0.2s ease;
+}

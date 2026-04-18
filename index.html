@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nubank Premium Carousel</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- Swiper CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.css"/>
+
+  <!-- Aplicação CSS -->
+  <link rel="stylesheet" href="./style.css"/>
+</head>
+
+<body>
+
+<div class="container">
+  <!-- Slider -->
+  <div class="swiper mySwiper">
+    <div class="swiper-wrapper">
+      <div class="swiper-slide">
+        <img src="./assets/nubank-home.avif" alt="Nubank Home" />
+      </div>
+      <div class="swiper-slide">
+        <img src="./assets/nu-ultravioleta.avif" alt="Nubank Ultravioleta" />
+      </div>
+      <div class="swiper-slide">
+        <img src="./assets/nu-empresas.avif" alt="Nubank Empresas" />
+      </div>
+    </div>
+
+    <!-- Setas com design customizado -->
+    <div class="swiper-button-next"></div>
+    <div class="swiper-button-prev"></div>
+  </div>
+
+  <!-- Controles -->
+  <div class="controls-container">
+    <button class="play-btn" id="playBtn">
+      <svg id="icon-pause" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="4" width="4" height="16"></rect><rect x="14" y="4" width="4" height="16"></rect></svg>
+      <span>Pause</span>
+    </button>
+  </div>
+</div>
+
+<!-- Swiper JS -->
+<script src="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.js"></script>
+
+<!-- Scripts -->
+<script src="./main.js"></script>
+
+</body>
+</html>

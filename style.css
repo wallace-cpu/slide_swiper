@@ -127,3 +127,47 @@ body {
 .play-btn svg {
     transition: all 0.2s ease;
 }
+
+/* --- RESPONSIVIDADE (MOBILE) --- */
+@media (max-width: 600px) {
+    .container {
+        width: 95%;
+        height: 380px;
+        border-radius: 20px;
+    }
+
+    .swiper {
+        padding-bottom: 45px;
+    }
+
+    .swiper-slide img {
+        width: 150px;
+        height: 190px;
+        border-radius: 15px;
+    }
+
+    /* Reduz tamanho e aproxima setas da borda */
+    .swiper-button-next,
+    .swiper-button-prev {
+        width: 36px;
+        height: 36px;
+    }
+
+    .swiper-button-next:after,
+    .swiper-button-prev:after {
+        font-size: 14px;
+    }
+
+    .swiper-button-prev { left: 12px; }
+    .swiper-button-next { right: 12px; }
+
+    /* Ajuste de métricas do botão Play */
+    .controls-container {
+        bottom: 15px;
+    }
+
+    .play-btn {
+        padding: 10px 24px;
+        font-size: 14px;
+    }
+}
